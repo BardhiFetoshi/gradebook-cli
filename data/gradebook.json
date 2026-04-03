@@ -1,0 +1,49 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Fatbardh Fetoshi"
+        },
+        {
+            "id": 2,
+            "name": "Fatlum Fetoshi"
+        },
+        {
+            "id": 3,
+            "name": "Fatbardh Fetoshi"
+        },
+        {
+            "id": 4,
+            "name": "Donald Trump"
+        }
+    ],
+    "courses": [
+        {
+            "code": "CS101",
+            "title": "Intro to CS"
+        },
+        {
+            "code": "MATH101",
+            "title": "Calculus I"
+        }
+    ],
+    "enrollments": [
+        {
+            "student_id": 1,
+            "course_code": "CS101",
+            "grades": [
+                90,
+                95,
+                95.0
+            ]
+        },
+        {
+            "student_id": 2,
+            "course_code": "MATH101",
+            "grades": [
+                85,
+                88
+            ]
+        }
+    ]
+}
